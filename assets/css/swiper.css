@@ -1,0 +1,58 @@
+/* .swiper {
+  width: 100%;
+  height: 100%;
+} */
+/* 
+.swiper-slide {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 400px;
+} */
+
+.swiper-slide-amazing {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  width: 400px;
+  height: fit-content;
+  flex-direction: row;
+  margin: 0 50px;
+}
+
+.swiper-slide-categories img {
+  display: block;
+  width: 90px;
+  height: 90px;
+  object-fit: cover;
+}
+
+/* .swiper-slide2 {
+  text-align: center;
+  font-size: 18px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 140px;
+} */
+
+.section-img {
+  width: 100%;
+  height: 252px;
+}
+
+.section-img-img1 {
+  width: 100%;
+  height: 252px;
+}
+
+.section-img-img2 {
+  width: 100%;
+  width: 126px;
+}
